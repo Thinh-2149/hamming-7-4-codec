@@ -1,6 +1,6 @@
-# Hamming(7,4) Codec in SystemVerilog
+# Hamming(7,4) Codec
 
-[Open the interactive lab](https://thinh-2149.github.io/systemverilog-hamming-7-4/)
+[Open the interactive lab](https://thinh-2149.github.io/hamming-7-4-codec/)
 
 Even parity is stored at one-based positions 1, 2 and 4. A nonzero syndrome identifies the bit to flip under the single-error assumption. This single-error-correcting code can miscorrect a double-bit error.
 
@@ -42,4 +42,4 @@ yosys -p 'read_verilog -sv rtl.sv; synth -top circuit; check -assert; stat'
 node build.cjs
 ```
 
-Open `dist/index.html` to see the lab with recorded samples. For the standalone model, open `lab.html` directly. The `verification` artifact includes `trace.vcd`, `trace.tsv`, `vectors.hex`, and `synthesis.txt`. [View the verification run](https://github.com/Thinh-2149/systemverilog-hamming-7-4/actions/runs/46258913314).
+Open `dist/index.html` to see the lab with recorded samples. For the standalone model, open `lab.html` directly. The `verification` artifact includes `trace.vcd`, `trace.tsv`, `vectors.hex`, and `synthesis.txt`. [View the verification run](https://github.com/Thinh-2149/hamming-7-4-codec/actions/runs/46258913314).
